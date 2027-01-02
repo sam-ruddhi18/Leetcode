@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/sam-ruddhi18/Leetcode/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/sam-ruddhi18/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sam-ruddhi18/Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0169-majority-element](https://github.com/sam-ruddhi18/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sam-ruddhi18/Leetcode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sam-ruddhi18/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/sam-ruddhi18/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sam-ruddhi18/Leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/sam-ruddhi18/Leetcode/tree/master/0169-majority-element) |
 | [0493-reverse-pairs](https://github.com/sam-ruddhi18/Leetcode/tree/master/0493-reverse-pairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sam-ruddhi18/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Binary Indexed Tree
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sam-ruddhi18/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/sam-ruddhi18/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/sam-ruddhi18/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/sam-ruddhi18/Leetcode/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/sam-ruddhi18/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -173,5 +176,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sam-ruddhi18/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sam-ruddhi18/Leetcode/tree/master/0268-missing-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sam-ruddhi18/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sam-ruddhi18/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
